@@ -6,7 +6,7 @@
 
 ### 👨‍💻 About Me  
 I am a **Java Full Stack Developer** with **4.9 years of experience** in designing, developing, and maintaining scalable enterprise applications.  
-I have hands-on experience working with **Java 8/17/21, Spring Boot, Spring data JPA, Spring MVC, Kafka**, **Microservices**, **PostgreSQL, Oracle**, and **Angular, Vue JS**, **AWS,AZURE** focusing on delivering high-quality and efficient backend solutions.
+I have hands-on experience working with **Java 8/17/21, Spring Boot, Hibernate, Spring data JPA, Spring MVC, Kafka**, **Microservices**, **PostgreSQL, Oracle**, and **Angular, Vue JS**, **AWS,AZURE** focusing on delivering high-quality and efficient backend solutions.
 
 ---
 
